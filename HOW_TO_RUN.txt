@@ -1,0 +1,34 @@
+========================================
+   HOW TO RUN ShareAgent (Super Simple!)
+========================================
+
+METHOD 1: Double-Click (Easiest!)
+==================================
+
+1. Open the ShareAgent folder on your Desktop
+2. Double-click "Predict_AAPL.bat" to get predictions
+3. Double-click "Train_AAPL.bat" to retrain the model
+
+That's it! No typing required.
+
+METHOD 2: PowerShell Script
+===========================
+
+1. Right-click "Run_ShareAgent.ps1"
+2. Choose "Run with PowerShell"
+3. Follow the prompts
+
+METHOD 3: Manual (Advanced)
+==========================
+
+Open PowerShell and run:
+
+For predictions:
+powershell -NoProfile -ExecutionPolicy Bypass -Command "cd 'c:\Users\jaipr\OneDrive\Desktop\Agent\ShareAgent'; & 'c:\Users\jaipr\AppData\Local\Programs\Python\Python312\python.exe' main.py --ticker AAPL --predict --period 7d"
+
+For training:
+powershell -NoProfile -ExecutionPolicy Bypass -Command "cd 'c:\Users\jaipr\OneDrive\Desktop\Agent\ShareAgent'; & 'c:\Users\jaipr\AppData\Local\Programs\Python\Python312\python.exe' main.py --ticker AAPL --train --period 7d"
+
+========================================
+Questions? Just double-click the batch files!
+========================================

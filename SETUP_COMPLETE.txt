@@ -1,0 +1,81 @@
+========================================
+   🎯 ShareAgent Pro - Complete Setup!
+========================================
+
+✅ **AGENT IS READY FOR INDIAN STOCK MONITORING!**
+
+========================================
+🚀 QUICK START (3 Simple Steps)
+========================================
+
+1️⃣ **Train the AI Model**
+   Double-click: Train_Indian_Model.bat
+   (Takes 2-3 minutes, do this first!)
+
+2️⃣ **Launch the Monitor**
+   Double-click: Start_GUI.bat
+   (Opens the monitoring interface)
+
+3️⃣ **Start Watching**
+   Click "▶️ Start Monitoring" in the GUI
+   (Agent monitors 40+ stocks every 5 minutes)
+
+========================================
+📊 WHAT IT DOES
+========================================
+
+• Monitors 40 major Indian stocks continuously
+• Analyzes 27 technical indicators + candlestick patterns
+• Shows real-time alerts for strong UP/DOWN signals
+• Desktop notifications for important alerts
+• Updates every 2 minutes during market hours
+• **NEW:** Agent Analysis section with moderate conviction stocks (60%+ confidence)
+• **NEW:** Multi-factor analysis combining RSI, volume, momentum, and patterns
+
+========================================
+🎯 ALERT EXAMPLES
+========================================
+
+🟢 RELIANCE - UP (85% confidence) STRONG
+🔴 TCS - DOWN (78% confidence) MODERATE
+
+========================================
+📁 IMPORTANT FILES
+========================================
+
+Train_Indian_Model.bat  → Train AI on Indian stocks
+Start_GUI.bat          → Launch monitoring interface
+share_agent_model.joblib → Trained AI model
+README_PRO.md          → Detailed documentation
+
+========================================
+⚙️ SETTINGS
+========================================
+
+• Alert Threshold: 70% confidence required
+• Analysis Interval: Every 5 minutes
+• Stocks Monitored: 40 major NSE stocks
+• Signal Types: STRONG (>80%) or MODERATE (70-80%)
+
+========================================
+💡 TIPS
+========================================
+
+• Best results during market hours (9:15 AM - 3:30 PM IST)
+• Keep internet connection stable
+• Close GUI properly when done monitoring
+• Retrain model weekly for best results
+
+========================================
+🔧 ADVANCED USAGE
+========================================
+
+Command line training:
+python main.py --train-indian
+
+Manual prediction:
+python main.py --ticker RELIANCE.NS --predict
+
+========================================
+🎉 ENJOY TRADING WITH AI INSIGHTS!
+========================================
